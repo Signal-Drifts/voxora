@@ -2,7 +2,7 @@
 
 Record Meetings and Browser Audio.
 
-Website: [https://signal-drifts.github.io/YoFile/suite.html?app=voxora](https://signal-drifts.github.io/YoFile/suite.html?app=voxora)
+Website: [https://projects.aisignaldrift.com/voxora/](https://projects.aisignaldrift.com/voxora/)
 
 Current release: **v1.4**
 
